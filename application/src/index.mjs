@@ -94,7 +94,7 @@ async function getUserById(id) {
   if (!result.Item) {
     return response(404, {
       success: false,
-      message: "Oops! User not found!"
+      message: "Oops! User not found!....."
     });
   }
 
