@@ -1,0 +1,8 @@
+
+node_modules
+.git
+.env
+.env.*
+*.zip
+npm-debug.log
+.DS_Store

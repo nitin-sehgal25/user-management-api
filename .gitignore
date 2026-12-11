@@ -1,0 +1,8 @@
+terraform/.terraform/
+terraform/*.tfplan
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+application/node_modules/
+node_modules/
+.env
+*.zip
