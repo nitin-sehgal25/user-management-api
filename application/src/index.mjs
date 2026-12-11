@@ -61,7 +61,7 @@ async function createUser(body) {
 
   return response(201, {
     success: true,
-    message: "User created successfully!",
+    message: "Perfect!User created successfully!",
     data: user
   });
 }
@@ -94,7 +94,7 @@ async function getUserById(id) {
   if (!result.Item) {
     return response(404, {
       success: false,
-      message: "User not found!"
+      message: "Oops! User not found!"
     });
   }
 
